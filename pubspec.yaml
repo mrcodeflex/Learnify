@@ -1,0 +1,25 @@
+name: learnify
+description: Learnify - Learn 12 languages without login. Offline-first, Duolingo-style language learning app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_tts: '>=4.0.2 <4.1.0'
+  shared_preferences: '>=2.2.3 <2.3.0'
+  speech_to_text: '>=6.6.2 <7.0.0'
+  permission_handler: '>=11.3.1 <11.4.0'
+  audioplayers: '>=6.0.0 <6.1.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
