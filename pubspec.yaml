@@ -14,7 +14,12 @@ dependencies:
   shared_preferences: '>=2.2.3 <2.3.0'
   speech_to_text: '>=6.6.2 <7.0.0'
   permission_handler: '>=11.3.1 <11.4.0'
-  audioplayers: 5.2.1
+  audioplayers: 6.0.0
+
+# audioplayers_android 5.1+ needs Android SDK 35 and a newer Flutter than 3.22,
+# so the Android part is pinned to 5.0.2 (works with audioplayers 6.0.0).
+dependency_overrides:
+  audioplayers_android: 5.0.2
 
 dev_dependencies:
   flutter_test:
